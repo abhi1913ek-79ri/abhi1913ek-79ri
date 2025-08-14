@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Abhishek Kumar Giri (Golu)
+# 👋 Hi, I'm Abhishek Kumar Giri
 
 🎓 **B.Tech IT Student @ USICT, GGSIPU (2023–2027)**  
 💻 **Web Developer | AI/ML Enthusiast | Problem Solver**  
