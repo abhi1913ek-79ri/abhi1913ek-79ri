@@ -37,8 +37,8 @@
 ---
 
 ## 📂 Featured Projects
-- **[QR Code Generator & Scanner](https://github.com/abhi1913ek-79ri/)** (React.js)  
-- **[Text Utility App](https://github.com/abhi1913ek-79ri/)** (React.js)  
+- **[QR Code Generator & Scanner](https://qr-code-hc6s.vercel.app/)** (React.js)  
+- **[Text Utility App](https://66c84999882f3d46dfc736b0--gleaming-crepe-2c0372.netlify.app)** (React.js)  
 - **[Basic Calculator](https://github.com/abhi1913ek-79ri/)** (React.js)
 
 ---
